@@ -18,25 +18,25 @@ Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souha
 **Pour les utilisateurs de la carte :**
 
 * [L'interface de l'application](./Interface) _(en cours de rédaction)_
-* [Devenir contributeur et écrire des cartes narratives](https://github.com/GradelerM/NAMOgeoweb/wiki/Become-a-contributor) _(en cours de rédaction)_
+* [Devenir contributeur et écrire des cartes narratives](./Become-a-contributor)
 
 **Pour les contributeurs :**
 
-* [La meilleure façon de publier ses couches](https://github.com/GradelerM/NAMOgeoweb/wiki/Best-way-to-publish) _(en cours de rédaction)_
-* [L'interface administrateur](https://github.com/GradelerM/NAMOgeoweb/wiki/Administrator-interface) _(en cours de rédaction)_
-* [L'outil de contribution](https://github.com/GradelerM/NAMOgeoweb/wiki/Storytool-interface) _(en cours de rédaction)_
+* [La meilleure façon de publier ses couches](./Best-way-to-publish) _(en cours de rédaction)_
+* [L'interface administrateur](./Administrator-interface) _(en cours de rédaction)_
+* [L'outil de contribution](./Storytool-interface) _(en cours de rédaction)_
 
 **Pour les développeurs :**
 
-* [Installation](https://github.com/GradelerM/NAMOgeoweb/wiki/Install) _(en cours de rédaction)_
-* [Structure générale de l'application](https://github.com/GradelerM/NAMOgeoweb/wiki/Structure-application) _(en cours de rédaction)_
-* [La base de données (PostgreSQL)](https://github.com/GradelerM/NAMOgeoweb/wiki/Database) _(en cours de rédaction)_
-* [Les variables globales (PHP)](https://github.com/GradelerM/NAMOgeoweb/wiki/Global-variables) _(en cours de rédaction)_
-* [L'API (PHP)](https://github.com/GradelerM/NAMOgeoweb/wiki/API) _(en cours de rédaction)_
-* [Les fonctions (JavaScript)](https://github.com/GradelerM/NAMOgeoweb/wiki/JS-functions) _(en cours de rédaction)_
-* [La donnée géographique](https://github.com/GradelerM/NAMOgeoweb/wiki/Geodata) _(en cours de rédaction)_
-* [Les cartes narratives](https://github.com/GradelerM/NAMOgeoweb/wiki/Storymaps) _(en cours de rédaction)_
-* [Développer de nouveaux éléments](https://github.com/GradelerM/NAMOgeoweb/wiki/Develop-new-elements) _(en cours de rédaction)_
+* [Installation](./Install) _(en cours de rédaction)_
+* [Structure générale de l'application](./Structure-application) _(en cours de rédaction)_
+* [La base de données (PostgreSQL)](./Database) _(en cours de rédaction)_
+* [Les variables globales (PHP)](./Global-variables) _(en cours de rédaction)_
+* [L'API (PHP)](./API) _(en cours de rédaction)_
+* [Les fonctions (JavaScript)](./JS-functions) _(en cours de rédaction)_
+* [La donnée géographique](./Geodata) _(en cours de rédaction)_
+* [Les cartes narratives](./Storymaps) _(en cours de rédaction)_
+* [Développer de nouveaux éléments](./Develop-new-elements) _(en cours de rédaction)_
 
 ---
 
