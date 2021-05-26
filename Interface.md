@@ -87,3 +87,21 @@ La bibliothèque des cartes narratives est alimentée par les contributeurs de l
 > Note : Il s'agit pour le moment d'une preuve de concept. Comme il est encore à l'état de développement, il n'est pas activé par défaut dans une nouvelle installation.
 
 Cet outil propose de créer un modèle selon de cadre conceptuel DPSIR à partir des couches de données qui sont affichées sur la carte. Comme il s'agit d'une fonctionnalité en cours de développement, **il n'est pour le moment pas accessible par défaut dans l'application** mais vous pouvez le rencontrer sur certains démonstrateurs comme [la plateforme NAMO GeoWeb du projet RestEAUr'Lag](https://resteaur-lag.teledetection.fr/).
+
+# La carte
+
+La carte est au cœur de l'application puisque c'est elle qui permet de représenter la donéne géographique. Tous les outils (voir les différents onglets présentés ci-dessus) sont dépendants de l'affichage cartographique.
+
+La carte est interactive : il est possible de la déplacer avec un clic maintenu de la souris (_pan_) et de régler de niveau de zoom soit avec la molette de la souris (en conservant le curseur dans l'emprise de la carte) soit en utilisant les boutons dans le coin supérieur droit de la carte.
+
+L'outil "marqueur" situé à gauche des boutons de zoom permet de placer, éditer et supprimer des marqueurs sur la carte. Ceux-ci ne sont pas enregistrés et disparaîssent à chaque rechargement de la carte. **Leur but est de permettre de marquer plusieurs points d'intérêt potentiels lors d'une animation utilisant la plateforme NAMO comme outil.** 
+
+> Note : À terme, il sera possible pour un utilisateur authentifié sur la plateforme de conserver ses marqueurs d'une session à une autre mais ce n'est pas le cas pour le moment. Gardez cela en tête au moment de placer des marqueurs sur la carte lors de votre consultation.
+
+Enfin, on trouve dans le coin inférieur droit l'échelle de la carte et les mentions légales des fonds de cartes qui sont affichés.
+
+# La légende « flottante »
+
+Ce qu'on appelle la « légende flottante » est la légende qui apparaît dans l'emprise de la carte dès qu'au moins une couche est affichée. Pour la faire apparaître, vous devez donc sélectionner une couche à afficher dans l'onglet « Couches » ou bien consulter une carte narrative qui utilise des couches.
+
+> Note : L'intérêt principal de cet outil est que l'utilisateur a en permanence la légende de sa carte sous les yeux, et ce quel que soit l'onglet dans lequel il navigue. Cette légende est aussi pratique dans le cas d'une capture d'écran.
