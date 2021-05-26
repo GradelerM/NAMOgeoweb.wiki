@@ -8,7 +8,7 @@ Ce wiki contient des informations à l'intention des développeurs et des utilis
 
 ## Les projets NAMO GeoWeb
 
-Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souhaitez directement tester un déploiement de NAMO GeoWeb, nous vous conseillons de commencer par là ! Et si vous avez vous-même une plateforme NAMO à partager (merci :smile:), n'hésitez pas à nous faire parvenir le lien de votre application pour que nous l'ajoutions ici !
+Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souhaitez directement tester un déploiement de NAMO GeoWeb, nous vous conseillons de commencer par là ! Et si vous avez vous-même une plateforme NAMO à partager (merci !), n'hésitez pas à nous faire parvenir le lien de votre application pour que nous l'ajoutions ici !
 
 * [La plateforme cartographique du Projet RestEAUr'Lag](https://resteaur-lag.teledetection.fr/) qui traite de la restauration écologique des lagunes méditerranéennes.
 * [Le projet Rivage (Guadeloupe)](https://rivage-guadeloupe.teledetection.fr/) sur la pollution à la chlordécone dans les Antilles.
@@ -24,7 +24,7 @@ Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souha
 
 **Pour les contributeurs :**
 
-* [La meilleure façon de publier ses couches](https://rivage-guadeloupe.teledetection.fr/Best-way-to-publish) _(en cours de rédaction)_
+* [La meilleure façon de publier ses couches](https://github.com/GradelerM/NAMOgeoweb/wiki/Best-way-to-publish) _(en cours de rédaction)_
 * [L'interface administrateur](https://github.com/GradelerM/NAMOgeoweb/wiki/Administrator-interface) _(en cours de rédaction)_
 * [L'outil de contribution](https://github.com/GradelerM/NAMOgeoweb/wiki/Storytool-interface) _(en cours de rédaction)_
 
