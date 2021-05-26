@@ -1,1 +1,1 @@
-[https://github.com/GradelerM/NAMOgeoweb/wiki/Link-page](Link-page)
+[Link-page](https://github.com/GradelerM/NAMOgeoweb/wiki/Link-page)
