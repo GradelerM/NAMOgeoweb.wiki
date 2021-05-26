@@ -4,8 +4,6 @@ Vous consultez actuellement le wiki de l'application web cartographique NAMO Geo
 
 Ce wiki contient des informations à l'intention des développeurs et des utilisateurs de l'application.
 
----
-
 ## Les projets NAMO GeoWeb
 
 Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souhaitez directement tester un déploiement de NAMO GeoWeb, nous vous conseillons de commencer par là ! Et si vous avez vous-même une plateforme NAMO à partager (merci !), n'hésitez pas à nous faire parvenir le lien de votre application pour que nous l'ajoutions ici !
@@ -19,7 +17,7 @@ Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souha
 
 **Pour les utilisateurs de la carte :**
 
-* [L'interface de l'application](https://github.com/GradelerM/NAMOgeoweb/wiki/Interface) _(en cours de rédaction)_
+* [L'interface de l'application](./Interface) _(en cours de rédaction)_
 * [Devenir contributeur et écrire des cartes narratives](https://github.com/GradelerM/NAMOgeoweb/wiki/Become-a-contributor) _(en cours de rédaction)_
 
 **Pour les contributeurs :**
