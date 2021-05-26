@@ -8,6 +8,8 @@
   * [Graphiques](#longlet-graphiques)
   * [Carte narrative](#longlet-carte-narrative)
   * [Modélisation](#longlet-modélisation)
+- [La carte](#la-carte)
+- [La légende « flottante »](#la-légende--flottante)
 
 ---
 
