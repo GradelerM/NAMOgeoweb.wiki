@@ -17,13 +17,13 @@ Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souha
 
 **Pour les utilisateurs de la carte :**
 
-* [L'interface de l'application](./Interface) _(en cours de rédaction)_
+* [L'interface de l'application](./Interface)
 * [Devenir contributeur et écrire des cartes narratives](./Become-a-contributor)
 
 **Pour les contributeurs :**
 
-* [La meilleure façon de publier ses couches](./Best-way-to-publish) _(en cours de rédaction)_
-* [L'interface administrateur](./Administrator-interface) _(en cours de rédaction)_
+* [La meilleure façon de publier ses couches](./Best-way-to-publish)
+* [L'interface administrateur](./Administrator-interface)
 * [L'outil de contribution et rédiger une carte narrative](./Storytool-interface) _(en cours de rédaction)_
 
 **Pour les développeurs :**
