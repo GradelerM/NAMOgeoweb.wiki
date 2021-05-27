@@ -24,7 +24,7 @@ Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souha
 
 * [La meilleure façon de publier ses couches](./Best-way-to-publish)
 * [L'interface administrateur](./Administrator-interface)
-* [L'outil de contribution et rédiger une carte narrative](./Storytool-interface) _(en cours de rédaction)_
+* [L'outil de contribution et rédiger une carte narrative](./Storytool-interface)
 
 **Pour les développeurs :**
 

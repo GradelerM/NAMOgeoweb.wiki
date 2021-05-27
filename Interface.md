@@ -1,15 +1,15 @@
 ##### Table des matières
 - [Ecran principal de la carte](#Écran-principal-de-la-carte)
-  * [Le menu supérieur](#le-menu-supérieur)
-- [Les onglets](#les-onglets)
-  * [Zones d'études](#longlet-zones-détude)
-  * [Fonds de carte](#longlet-fonds-de-carte)
-  * [Couches](#longlet-couches)
-  * [Graphiques](#longlet-graphiques)
-  * [Carte narrative](#longlet-carte-narrative)
-  * [Modélisation](#longlet-modélisation)
-- [La carte](#la-carte)
-- [La légende « flottante »](#la-légende--flottante)
+  * [Le menu supérieur](#Le-menu-supérieur)
+- [Les onglets](#Les-onglets)
+  * [Zones d'études](#Zones-détudes)
+  * [Fonds de carte](#Fonds-de-carte)
+  * [Couches](#Couches)
+  * [Graphiques](#Graphiques)
+  * [Cartes narratives](#Cartes-narratives)
+  * [Modélisation](#Modélisation)
+- [La carte](#La-carte)
+- [La légende « flottante »](#La-légende--flottante)
 
 ---
 
@@ -38,7 +38,7 @@ L'écran de l'application est divisé en plusieurs sections : une barre de menu 
 Ce menu regroupe les fonctionnalités installées pour cette carte. Cliquer sur un outil déplie l'onglet contenant les options associées. Cliquer une nouvelle fois sur l'outil actif ou sur la flèche en haut à droite de l'onglet permet de le replier pour optimiser l'espace alloué à la carte.
 Divers boutons d'information `(i)` sont présents sur ces onglets. Cliquez-dessus pour obtenir des informations sur les éléments associés.
 
-## L'onglet "Zones d'étude"
+## Zones d'études
 
 Les "Zones d'études" sont des raccourcis sous forme de miniatures cartographiques pour zoomer sur des zones d'intérêt. Elles sont définies par les administrateurs de l'application. Cliquer sur l'une de ces miniatures ajustera instantanément le centre et le niveau de zoom de la carte pour qu'ils correspondent à la zone d'étude souhaitée.
 
@@ -46,13 +46,13 @@ Les "Zones d'études" sont des raccourcis sous forme de miniatures cartographiqu
 
 > Note : Ils n'est pour le moment pas possible d'éditer les zones d'études depuis l'interface administrateur. La fonctionnalité sera ajoutée dans de prochains développements.
 
-## L'onglet "Fonds de carte"
+## Fonds de carte
 
 Une série de miniatures permettent d'avoir un aperçu des différents fonds de carte disponibles. Les fonds de carte sont des couches uniques (on ne peut en afficher qu'un à la fois) qui représentent le territoire sans hiatus et par-dessus lequel afficher les données. Les accès aux fonds de cartes suivants sont configurés par défaut dans l'application : le fond de carte Standard d'OpenStreetMap (Standard), l'imagerie ESRI (World Imagery) et la carte topographique ESRI (World Topographic map). Les administrateurs de l'application ont la possibilité d'ajouter de nouveaux fonds de carte.
 
 > Note : Ils n'est pour le moment pas possible d'éditer les fond de carte depuis l'interface administrateur. La fonctionnalité sera ajoutée dans de prochains développements.
 
-## L'onglet "Couches"
+## Couches
 
 Les couches de données disponibles sont classées par thématiques (définies dans l'[interface administrateur](./Administrator-interface) par les administrateurs ou les éditeurs). Il est possible de déployer / replier ces thèmes en cliquant dessus pour masquer les couches associées.
 
@@ -68,7 +68,7 @@ Il est possible de faire varier l'opacité de chacune des couches. Certaines dis
 
 La légende pour chaque couche affichée sur la carte est répliquée dans le cadre de légende à droite de l'écran.
 
-## L'onglet "Graphiques"
+## Graphiques
 
 > Note : L'onglet fonctionne à partir de couches WMS qui ne sont pas encore officiellement supportées par NAMO GeoWeb. Comme il est encore à l'état de développement, il n'est pas activé par défaut dans une nouvelle installation.
 
@@ -76,15 +76,15 @@ On retrouve dans cet outil les graphiques associés aux couches affichées sur l
 
 > Note : Vous pouvez vous rendre sur [la plateforme du projet RestEAUr'Lag](https://resteaur-lag.teledetection.fr/) pour avoir un aperçu du fonctionnement de cet onglet pour le moment. Au moment de la rédaction de cette documentation le seul graphique disponible est celui représentant l'évolution de la population par commune au cours du temps. Pour y accéder, la couche "Population par année de recensement" de la catégorie "Démographie" doit être affichée sur la carte depuis l'onglet "Couches". Cliquer sur une des communes pour lesquelles la population est représentée permet d'afficher l'évolution de sa démographie sur le graphique.
 
-## L'onglet "Carte narrative"
+## Cartes narratives
 
-La carte narrative propose une série d'histoire à découvrir. Celles-ci sont classées par collections qui peuvent être repliées en cliquant sur leur titre afin de rendre l'interface plus lisible.
+La bibliothèque des cartes narratives propose une série d'histoire à découvrir. Celles-ci sont classées par collections qui peuvent être repliées en cliquant sur leur titre afin de rendre l'interface plus lisible.
 
 Cliquer sur le titre d'une histoire permet d'entrer en mode lecture. Le contenu de l'histoire soit du texte et divers médias est affiché dans l'onglet du menu, et la carte se met à jour au fur et à mesure que le texte défile pour illustrer le propos (faire défiler avec la molette de la souris). Une barre d'outils est mise à la disposition de l'utilisateur pour lui permettre de régler la largeur de la zone de texte ainsi que d'ajuster la taille de la police utilisée.
 
 La bibliothèque des cartes narratives est alimentée par les contributeurs de l'application. Il vous est possible de demander un accès aux administrateurs d'une plateforme NAMO GeoWeb si vous souhaitez y publier vos propres cartes narratives (voir la page [Devenir contributeur](./Become-a-contributor)).
 
-## L'onglet "Modélisation"
+## Modélisation
 
 > Note : Il s'agit pour le moment d'une preuve de concept. Comme il est encore à l'état de développement, il n'est pas activé par défaut dans une nouvelle installation.
 

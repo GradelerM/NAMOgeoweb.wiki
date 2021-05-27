@@ -74,7 +74,7 @@ Cet onglet permet de gérer les collections dans lequelles classer les cartes na
 
 * **Renommer une collection existante :** cliquez sur le bouton des paramètres ![icone des paramètres](pictures/icon-parameters.png) pour accéder aux options et choisissez "Renommer", puis entrez le nouveau nom souhaité dans le champ qui s'affiche.
 
-* **Réordonner les collections :** faites un simple glisser-déposer vers le haut ou vers le bas pour réordonner les collections (placer le curseur sur une collection, cliquer et maintenez le clic pour la déplacer avec votre souris, puis relâchez-là à sa nouvelle position).
+* **Réordonner les collections :** faites un simple glisser-déposer vers le haut ou vers le bas pour réordonner les collections (placer le curseur sur une collection, cliquer et maintenir le clic pour la déplacer avec votre souris, puis relâcher à sa nouvelle position).
 
 > Note : La position "Aucune" ne peut pas être réordonnée. Sa position est fixée en bas de la liste.
 
@@ -183,7 +183,7 @@ Cet onglet permet de gérer les thèmes dans lequelles classer les couches dispo
 
 * **Renommer un thème existant :** cliquez sur le bouton des paramètres ![icone des paramètres](pictures/icon-parameters.png) pour accéder aux options et choisissez "Renommer", puis entrez le nouveau nom souhaité dans le champ qui s'affiche.
 
-* **Réordonner les thèmes :** faites un simple glisser-déposer vers le haut ou vers le bas pour réordonner les thèmes (placer le curseur sur une collection, cliquer et maintenez le clic pour la déplacer avec votre souris, puis relâchez-là à sa nouvelle position).
+* **Réordonner les thèmes :** faites un simple glisser-déposer vers le haut ou vers le bas pour réordonner les thèmes (placer le curseur sur un thème, cliquer et maintenir le clic pour le déplacer avec votre souris, puis relâcher à sa nouvelle position).
 
 > Note : La position "Autres" ne peut pas être réordonnée. Sa position est fixée en bas de la liste.
 
