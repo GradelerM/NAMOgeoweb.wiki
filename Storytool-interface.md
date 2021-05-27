@@ -1,14 +1,19 @@
 ##### Table des matières
-- [Utilisateurs](#Utilisateurs)
-  * [Utilisateurs en attente](#Utilisateurs-en-attente)
-  * [Utilisateurs autorisés](#Utilisateurs-autorisés)
-  * [Les rôles](#Les-rôles)
-- [Collections](#Collections)
-- [Entrepôts](#Entrepôts)
-  * [Ajouter une source](#Ajouter-une-source)
-  * [Ajouter une couche](#Ajouter-une-couche)
-- [Couches](#Couches)
-- [Thèmes](#Thèmes)
+- [Liste des cartes](#Liste-des-cartes)
+  * [Le statut d'une carte narrative](#Le-statut-dune-carte-narrative)
+  * [Créer une nouvelle carte narrative](#Créer-une-nouvelle-carte-narrative)
+  * [Gérer mes cartes narratives](#Gérer-mes-cartes-narratives)
+  * [Les cartes narratives en attente de publication](#Les-cartes-narratives-en-attente-de-publication)
+  * [Les cartes narratives publiées](#Les-cartes-narratives-publiées)
+- [Informations](#Informations)
+- [Éditeur](#Éditeur)
+  * [Déroulé de ma carte narrative](#Déroulé-de-ma-carte-narrative)
+  * [Contenu du chapitre](#Contenu-du-chapitre)
+    * [Bloc de texte](#Bloc-de-texte)
+    * [Bloc d'image](#Bloc-dimage)
+  * [Carte du chapitre](#Carte-du-chapitre)
+- [Aperçu](#Aperçu)
+- [Publier](#Publier)
 
 ---
 
@@ -114,9 +119,9 @@ L'onglet d'édition est au cœur de l'outil car il permet d'ajouter du contenu �
 
 1. **[Déroulé de ma carte narrative](#Déroulé-de-ma-carte-narrative)**
 
-2. **[Éditeur du contenu du chapitre](#Éditeur-du-contenu-du-chapitre)**
+2. **[Contenu du chapitre](#Contenu-du-chapitre)**
 
-3. **[Éditeur de la carte du chapitre](#Éditeur-de-la-carte-du-chapitre)**
+3. **[Carte du chapitre](#Carte-du-chapitre)**
 
 ### Déroulé de ma carte narrative
 
@@ -132,7 +137,7 @@ Il correspond à la table des matières de la carte narrative et contient un ava
 
 * **Pour supprimer un chapitre**, cliquez sur le bouton paramètres ![Paramètres](pictures/icon-parameters.png) associé et sélectionnez "Supprimer". Le chapitre et son contenu seront supprimés après confirmation. **Attention, cette action est irréversible.**
 
-### Éditeur du contenu du chapitre
+### Contenu du chapitre
 
 Une fois le chapitre activé (en cliquant dessus) il est possible d'éditer son contenu. **Dans NAMO GeoWeb, les chapitres des cartes narratives sont découpés en "blocs".** Il en existe pour le moment deux sortes : les blocs de texte et les blocs d'image. Il est aussi possible de **réordonner les blocs** qui composent un chapitre de la même manière qu'on réordonne les chapitres du "Déroulé de ma carte narrative".
 
@@ -193,7 +198,7 @@ Les blocs d'image permettent à un utilisateur d'importer sur le serveur une ima
 
 > Note : Il n'y a actuellement aucune sécurité qui force l'utilisateur à définir une légende pour son image, mais cela reste vivement conseillé (valeur par exemple nécessaire pour pouvoir afficher l'image en plein écran lors de la lecture d'une carte narrative).
 
-### Éditeur de la carte du chapitre
+### Carte du chapitre
 
 L'éditeur de la carte du chapitre permet de régler l'emprise cartographique et les couches de données associées au chapitre.
 
