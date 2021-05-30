@@ -1,5 +1,7 @@
 # NAMO GeoWeb
 
+![Logo horizontal NAMO](logos/horizontalNAMO.svg)
+
 Vous consultez actuellement le wiki de l'application web cartographique NAMO GeoWeb. Il n'est pour le moment disponible qu'en français mais sera traduit en anglais dans une prochaine version.
 
 Ce wiki contient des informations à l'intention des développeurs et des utilisateurs de l'application.
@@ -28,7 +30,7 @@ Nous listons ici les plateformes NAMO GeoWeb disponibles en ligne. Si vous souha
 
 **Pour les développeurs :**
 
-* [Installation](./Install) _(en cours de rédaction)_
+* [Installation](./Install)
 * [Structure générale de l'application](./Structure-application) _(en cours de rédaction)_
 * [La base de données (PostgreSQL)](./Database) _(en cours de rédaction)_
 * [Les variables globales (PHP)](./Global-variables) _(en cours de rédaction)_

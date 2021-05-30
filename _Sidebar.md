@@ -1,2 +1,7 @@
 * [Home](https://github.com/GradelerM/NAMOgeoweb/wiki)
-* [Link-page](https://github.com/GradelerM/NAMOgeoweb/wiki/Link-page)
+* [L'interface de l'application](./Interface)
+* [Devenir contributeur et écrire des cartes narratives](./Become-a-contributor)
+* [La meilleure façon de publier ses couches](./Best-way-to-publish)
+* [L'interface administrateur](./Administrator-interface)
+* [L'outil de contribution et rédiger une carte narrative](./Storytool-interface)
+* [Installation](./Install)
